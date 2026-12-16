@@ -1,0 +1,310 @@
+[
+  {
+    "description": "A normal DNS lookup and web request. Nothing should be flagged.",
+    "file": "healthy-web.pcap",
+    "id": "healthy-web",
+    "symptom": "",
+    "title": "Healthy page load"
+  },
+  {
+    "description": "A client connects to a port where nothing is listening.",
+    "file": "connection-refused.pcap",
+    "id": "connection-refused",
+    "symptom": "cannot_connect",
+    "title": "Connection refused"
+  },
+  {
+    "description": "SYN packets to a host that never answers.",
+    "file": "no-reply.pcap",
+    "id": "no-reply",
+    "symptom": "cannot_connect",
+    "title": "No reply to connection"
+  },
+  {
+    "description": "A name that does not exist and a DNS server that does not answer.",
+    "file": "dns-failure.pcap",
+    "id": "dns-failure",
+    "symptom": "name_not_found",
+    "title": "DNS failures"
+  },
+  {
+    "description": "A connection that is reset by the server after data was exchanged.",
+    "file": "reset-midway.pcap",
+    "id": "reset-midway",
+    "symptom": "disconnects",
+    "title": "Reset partway"
+  },
+  {
+    "description": "Retransmissions, duplicate ACKs and a long pause during a download.",
+    "file": "slow-transfer.pcap",
+    "id": "slow-transfer",
+    "symptom": "slow",
+    "title": "Slow transfer"
+  },
+  {
+    "description": "Port unreachable and fragmentation needed messages.",
+    "file": "icmp-errors.pcap",
+    "id": "icmp-errors",
+    "symptom": "cannot_connect",
+    "title": "ICMP errors"
+  },
+  {
+    "description": "The server answers a connection attempt but the client never confirms.",
+    "file": "half-open.pcap",
+    "id": "half-open",
+    "symptom": "cannot_connect",
+    "title": "Handshake never completes"
+  },
+  {
+    "description": "A DNS answer after 2.5 seconds and a name with no A record.",
+    "file": "dns-slow.pcap",
+    "id": "dns-slow",
+    "symptom": "slow",
+    "title": "Slow DNS and missing record"
+  },
+  {
+    "description": "A host using a self-assigned 169.254.x.x address.",
+    "file": "self-assigned.pcap",
+    "id": "self-assigned",
+    "symptom": "no_ip",
+    "title": "No DHCP address"
+  },
+  {
+    "description": "Traffic the tool does not diagnose is still listed and viewable.",
+    "file": "unknown-protocols.pcap",
+    "id": "unknown-protocols",
+    "symptom": "",
+    "title": "Unknown protocols"
+  },
+  {
+    "description": "The offered address is requested twice and never acknowledged.",
+    "file": "dhcp-no-ack.pcap",
+    "id": "dhcp-no-ack",
+    "symptom": "no_ip",
+    "title": "DHCP never acknowledged"
+  },
+  {
+    "description": "An ARP probe for an address is answered by another device.",
+    "file": "arp-conflict.pcap",
+    "id": "arp-conflict",
+    "symptom": "no_ip",
+    "title": "Address conflict"
+  },
+  {
+    "description": "A device answers with an SNMP error status.",
+    "file": "snmp-error.pcap",
+    "id": "snmp-error",
+    "symptom": "",
+    "title": "SNMP error status"
+  },
+  {
+    "description": "A server rejects the handshake with a fatal alert.",
+    "file": "tls-alert.pcap",
+    "id": "tls-alert",
+    "symptom": "cannot_connect",
+    "title": "TLS handshake failure"
+  },
+  {
+    "description": "A ClientHello that the server answers with a reset.",
+    "file": "tls-no-hello.pcap",
+    "id": "tls-no-hello",
+    "symptom": "cannot_connect",
+    "title": "TLS: no ServerHello"
+  },
+  {
+    "description": "IKE_SA_INIT is retried and never answered.",
+    "file": "ike-no-answer.pcap",
+    "id": "ike-no-answer",
+    "symptom": "cannot_connect",
+    "title": "IPsec peer not answering"
+  },
+  {
+    "description": "The peer answers IKE_SA_INIT with NO_PROPOSAL_CHOSEN.",
+    "file": "ike-error.pcap",
+    "id": "ike-error",
+    "symptom": "cannot_connect",
+    "title": "IPsec proposal rejected"
+  },
+  {
+    "description": "A client broadcasts Discover three times and gets no address.",
+    "file": "dhcp-no-offer.pcap",
+    "id": "dhcp-no-offer",
+    "symptom": "no_ip",
+    "title": "No DHCP offer"
+  },
+  {
+    "description": "The server answers a request with a NAK.",
+    "file": "dhcp-nak.pcap",
+    "id": "dhcp-nak",
+    "symptom": "no_ip",
+    "title": "DHCP refused"
+  },
+  {
+    "description": "Two devices answer ARP for the same address.",
+    "file": "arp-duplicate.pcap",
+    "id": "arp-duplicate",
+    "symptom": "cannot_connect",
+    "title": "Duplicate IP address"
+  },
+  {
+    "description": "A request for a page that does not exist.",
+    "file": "http-404.pcap",
+    "id": "http-404",
+    "symptom": "",
+    "title": "HTTP 404"
+  },
+  {
+    "description": "A server error reply.",
+    "file": "http-503.pcap",
+    "id": "http-503",
+    "symptom": "",
+    "title": "HTTP 503"
+  },
+  {
+    "description": "The server takes four seconds to answer.",
+    "file": "http-slow.pcap",
+    "id": "http-slow",
+    "symptom": "slow",
+    "title": "Slow HTTP response"
+  },
+  {
+    "description": "The printer says it is not accepting jobs.",
+    "file": "ipp-error.pcap",
+    "id": "ipp-error",
+    "symptom": "cannot_print",
+    "title": "Printer IPP error"
+  },
+  {
+    "description": "A printer-status SNMP query gets no answer.",
+    "file": "snmp-printer.pcap",
+    "id": "snmp-printer",
+    "symptom": "cannot_print",
+    "title": "Printer ignores SNMP"
+  },
+  {
+    "description": "A raw port 9100 job stalls on a zero window.",
+    "file": "print-stall.pcap",
+    "id": "print-stall",
+    "symptom": "cannot_print",
+    "title": "Printer stops accepting data"
+  },
+  {
+    "description": "Full-size packets vanish while small ones work.",
+    "file": "pmtu-blackhole.pcap",
+    "id": "pmtu-blackhole",
+    "symptom": "slow",
+    "title": "Path MTU black hole"
+  },
+  {
+    "description": "The sender keeps using packets bigger than a router allows.",
+    "file": "pmtu-ignored.pcap",
+    "id": "pmtu-ignored",
+    "symptom": "slow",
+    "title": "MTU limit ignored"
+  },
+  {
+    "description": "Neighbor Solicitations that nobody answers.",
+    "file": "nd-no-answer.pcap",
+    "id": "nd-no-answer",
+    "symptom": "cannot_connect",
+    "title": "IPv6 neighbour silent"
+  },
+  {
+    "description": "Duplicate address detection is answered.",
+    "file": "ipv6-duplicate.pcap",
+    "id": "ipv6-duplicate",
+    "symptom": "no_ip",
+    "title": "Duplicate IPv6 address"
+  },
+  {
+    "description": "Router Solicitations get no advertisement.",
+    "file": "rs-no-answer.pcap",
+    "id": "rs-no-answer",
+    "symptom": "no_ip",
+    "title": "No IPv6 router"
+  },
+  {
+    "description": "A router advertisement with lifetime 0 and no prefix.",
+    "file": "ra-problems.pcap",
+    "id": "ra-problems",
+    "symptom": "no_ip",
+    "title": "Bad router advertisement"
+  },
+  {
+    "description": "Solicit messages with no Advertise.",
+    "file": "dhcpv6-no-answer.pcap",
+    "id": "dhcpv6-no-answer",
+    "symptom": "no_ip",
+    "title": "No DHCPv6 answer"
+  },
+  {
+    "description": "The server advertises NoAddrsAvail.",
+    "file": "dhcpv6-status.pcap",
+    "id": "dhcpv6-status",
+    "symptom": "no_ip",
+    "title": "DHCPv6 no addresses"
+  },
+  {
+    "description": "The mail server refuses a recipient with 550.",
+    "file": "smtp-550.pcap",
+    "id": "smtp-550",
+    "symptom": "",
+    "title": "SMTP rejection"
+  },
+  {
+    "description": "The FTP server answers 530.",
+    "file": "ftp-530.pcap",
+    "id": "ftp-530",
+    "symptom": "",
+    "title": "FTP login failed"
+  },
+  {
+    "description": "The called user is not found.",
+    "file": "sip-404.pcap",
+    "id": "sip-404",
+    "symptom": "cannot_connect",
+    "title": "SIP 404"
+  },
+  {
+    "description": "An INVITE is repeated and never answered.",
+    "file": "sip-no-answer.pcap",
+    "id": "sip-no-answer",
+    "symptom": "cannot_connect",
+    "title": "SIP server silent"
+  },
+  {
+    "description": "The file server rejects the login.",
+    "file": "smb2-logon.pcap",
+    "id": "smb2-logon",
+    "symptom": "cannot_connect",
+    "title": "SMB2 logon failure"
+  },
+  {
+    "description": "Time requests get no reply.",
+    "file": "ntp-no-answer.pcap",
+    "id": "ntp-no-answer",
+    "symptom": "cannot_connect",
+    "title": "NTP server silent"
+  },
+  {
+    "description": "A Kiss-o'-Death RATE reply.",
+    "file": "ntp-kiss.pcap",
+    "id": "ntp-kiss",
+    "symptom": "",
+    "title": "NTP says slow down"
+  },
+  {
+    "description": "HTTP, TLS, SSH, SIP, SMB2, DHCP, IKE, NTP, DNS and SMTP recognised by content, not port.",
+    "file": "unusual-ports.pcap",
+    "id": "unusual-ports",
+    "symptom": "",
+    "title": "Services on unusual ports"
+  },
+  {
+    "description": "TLS, IPsec, DHCP, HTTP, printing, DNS and NTP all working. Nothing should be flagged.",
+    "file": "healthy-services.pcap",
+    "id": "healthy-services",
+    "symptom": "",
+    "title": "Healthy services"
+  }
+]
